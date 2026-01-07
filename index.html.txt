@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>STARTENG GROUP</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0B1C2D;
+    color:#ffffff;
+    line-height:1.9;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 25px;
+}
+h1{
+    font-size:48px;
+    letter-spacing:3px;
+    margin-bottom:10px;
+}
+h2{
+    color:#9EC9FF;
+    margin-top:50px;
+    border-bottom:1px solid #1F6ED5;
+    padding-bottom:8px;
+}
+p{
+    font-size:18px;
+    color:#E6E6E6;
+}
+.box{
+    background:#123A63;
+    padding:30px;
+    border-radius:12px;
+    margin-top:25px;
+}
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 32px;
+    background:#1F6ED5;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+footer{
+    margin-top:80px;
+    text-align:center;
+    font-size:14px;
+    color:#B0B0B0;
+}
+
+/* Privacy Modal */
+.modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.85);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+}
+.modal-content{
+    background:#123A63;
+    padding:35px;
+    border-radius:12px;
+    max-width:600px;
+}
+.modal-content button{
+    margin-top:20px;
+    padding:12px 30px;
+    background:#1F6ED5;
+    border:none;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+}
+</style>
+
+<script>
+window.onload = function(){
+    if(!localStorage.getItem("privacyAccepted")){
+        document.getElementById("privacyModal").style.display="flex";
+    }
+}
+function acceptPrivacy(){
+    localStorage.setItem("privacyAccepted","true");
+    document.getElementById("privacyModal").style.display="none";
+}
+</script>
+</head>
+
+<body>
+
+<div id="privacyModal" class="modal">
+  <div class="modal-content">
+    <h2>سياسة الخصوصية</h2>
+    <p>
+      باستخدامك لموقع Starteng Group فإنك توافق على جمع واستخدام المعلومات
+      بما يحقق حماية البيانات وتحسين تجربة المستخدم.
+    </p>
+    <p>
+      لا يتم مشاركة أي بيانات شخصية مع أطراف خارجية إلا للمتطلبات القانونية أو التشغيلية.
+    </p>
+    <button onclick="acceptPrivacy()">أوافق</button>
+  </div>
+</div>
+
+<div class="container">
+
+<h1>STARTENG GROUP</h1>
+<p><strong>مجموعة تشغيل وإدارة المتاجر والعلامات التجارية الرقمية</strong></p>
+
+<div class="box">
+<p>
+Starteng Group هي مجموعة تشغيلية متخصصة في تأسيس وإدارة وتطوير المشاريع الرقمية
+والمتاجر الإلكترونية وفق منهجيات احترافية تركز على الجودة والاستدامة وبناء
+علامات تجارية موثوقة.
+</p>
+</div>
+
+<h2>متاجرنا</h2>
+<div class="box">
+<p>
+<strong>Starteng Store</strong><br>
+أحد مشاريع Starteng Group، متجر إلكتروني يقدم منتجات مختارة بعناية وفق أعلى
+معايير الجودة والخدمة.
+</p>
+<a class="button" href="https://salla.sa/Starting-1" target="_blank">زيارة المتجر</a>
+</div>
+
+<h2>من نحن</h2>
+<p>
+نعمل في Starteng Group من خلال هيكل تشغيلي موحد يضمن الكفاءة والحوكمة
+والقدرة على التوسع في التجارة الإلكترونية.
+</p>
+
+<h2>رؤيتنا</h2>
+<p>
+أن نكون مجموعة تشغيل رقمية رائدة في بناء وإدارة العلامات التجارية
+على مستوى التجارة الإلكترونية.
+</p>
+
+<h2>الشروط والأحكام</h2>
+<div class="box">
+<p>
+يخضع استخدام هذا الموقع وجميع الخدمات المقدمة من Starteng Group
+للشروط والأحكام المعمول بها.
+</p>
+<p>
+يلتزم المستخدم باستخدام الموقع بشكل قانوني وعدم إساءة استخدام المحتوى
+أو الخدمات، وتحتفظ Starteng Group بحق تعديل الشروط في أي وقت.
+</p>
+</div>
+
+<footer>
+© 2026 جميع حقوق الطبع والنشر محفوظة لدى Starteng Group
+</footer>
+
+</div>
+
+</body>
+</html>
